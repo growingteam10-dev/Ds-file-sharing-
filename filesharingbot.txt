@@ -1,0 +1,141 @@
+Traceback (most recent call last):
+  File "/home/mandip/Downloads/File-Sharing-Bot/plugins/bsettings.py", line 111, in settings
+    await retry_on_flood(message.edit_message_media)(
+  File "/home/mandip/Downloads/File-Sharing-Bot/helper/helper_func.py", line 625, in wrapped
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/types/bots_and_keyboards/callback_query.py", line 340, in edit_message_media
+    return await self._client.edit_message_media(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/methods/messages/edit_message_media.py", line 121, in edit_message_media
+    r = await self.invoke(
+        ^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/methods/advanced/invoke.py", line 109, in invoke
+    r = await session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/session/session.py", line 725, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/session/session.py", line 684, in send
+    RPCError.raise_it(result, type(data))
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/errors/rpc_error.py", line 216, in raise_it
+    raise error_type(
+pyrogram.errors.exceptions.bad_request_400.EntityBoundsInvalid: Telegram says: [400 ENTITY_BOUNDS_INVALID] - A specified [entity offset or length](https://core.telegram.org/api/entities#entity-length) is invalid, see [here »](https://core.telegram.org/api/entities#entity-length) for info on how to properly compute the entity offset/length. (caused by "messages.EditMessage")
+ '<tg-emoji emoji-id="5444869180899752137">⚙️</tg-emoji>\n'
+ '\n',
+ '<tg-emoji emoji-id="5444939047132755535">🔹</tg-emoji> ʀᴏᴛᴀɪɴɢ ᴄʀᴇᴅɪᴛꜱ : '
+ '<code>0</code>\n',
+ '<tg-emoji emoji-id="5444939047132755535">🔹</tg-emoji> ᴀᴜᴛᴏ ᴅᴇʟᴇᴛᴇ ᴍᴏᴅᴇ: '
+ '<code>False</code>\n',
+ '<tg-emoji emoji-id="5444939047132755535">🔹</tg-emoji> ᴀᴜᴛᴏ ᴅᴇʟᴇᴛᴇ ᴛɪᴍᴇ: '
+ '<code>0</code>\n',
+ '<tg-emoji emoji-id="5444939047132755535">🔹</tg-emoji> ᴄᴜꜱᴛᴏᴍ ᴄᴀᴘᴛɪᴏɴ: '
+ '<code>None</code>\n',
+ '<tg-emoji emoji-id="5444939047132755535">🔹</tg-emoji> ᴘʀᴏᴛᴇᴄᴛ ᴄᴏɴᴛᴇɴᴛ: '
+ '<code>False</code>\n',
+ '<tg-emoji emoji-id="5444939047132755535">🔹</tg-emoji> ᴄʜᴀɴɴᴇʟ ʙᴜᴛᴛᴏɴ: '
+ '<code>False</code>\n',
+ '<tg-emoji emoji-id="5444939047132755535">🔹</tg-emoji> ꜰʀᴇᴇ ᴄʀᴇᴅɪᴛꜱ : '
+ '<code>0</code>\n',
+ '<tg-emoji emoji-id="5444939047132755535">🔹</tg-emoji> ꜱʜᴏʀᴛɴᴇʀ ᴄʀᴇᴅɪᴛ : '
+ '<code>0</code>\n',
+ '<tg-emoji emoji-id="5444939047132755535">🔹</tg-emoji> ꜱʜᴏʀᴛɴᴇʀ ᴛɪᴍᴇ ʟɪᴍɪᴛ: '
+ '<code>0</code>\n',
+ '<tg-emoji emoji-id="5444939047132755535">🔹</tg-emoji> ᴍᴜʟᴛɪ ꜱʜᴏʀᴛɴᴇʀ: '
+ '<code>0</code>\n',
+ '<tg-emoji emoji-id="5444939047132755535">🔹</tg-emoji> ꜱʜᴏʀᴛɴᴇʀ ᴍᴏᴅᴇ: '
+ '<code></code>\n',
+ '</b>']
+Traceback (most recent call last):
+  File "/home/mandip/Downloads/File-Sharing-Bot/plugins/bsettings.py", line 125, in settings
+    await retry_on_flood(message.reply_photo)(
+  File "/home/mandip/Downloads/File-Sharing-Bot/helper/helper_func.py", line 625, in wrapped
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/types/messages_and_media/message.py", line 5177, in reply_photo
+    return await self._client.send_photo(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/methods/messages/send_photo.py", line 388, in send_photo
+    r = await self.invoke(rpc, business_connection_id=business_connection_id)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/methods/advanced/invoke.py", line 109, in invoke
+    r = await session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/session/session.py", line 725, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/session/session.py", line 684, in send
+    RPCError.raise_it(result, type(data))
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/errors/rpc_error.py", line 216, in raise_it
+    raise error_type(
+pyrogram.errors.exceptions.bad_request_400.EntityBoundsInvalid: Telegram says: [400 ENTITY_BOUNDS_INVALID] - A specified [entity offset or length](https://core.telegram.org/api/entities#entity-length) is invalid, see [here »](https://core.telegram.org/api/entities#entity-length) for info on how to properly compute the entity offset/length. (caused by "messages.SendMedia")
+Traceback (most recent call last):
+  File "/home/mandip/Downloads/File-Sharing-Bot/plugins/bsettings.py", line 145, in settings
+    await retry_on_flood(message.reply_photo)(
+  File "/home/mandip/Downloads/File-Sharing-Bot/helper/helper_func.py", line 625, in wrapped
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/types/messages_and_media/message.py", line 5177, in reply_photo
+    return await self._client.send_photo(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/methods/messages/send_photo.py", line 381, in send_photo
+    reply_markup=await reply_markup.write(self) if reply_markup else None,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/types/bots_and_keyboards/inline_keyboard_markup.py", line 65, in write
+    for b in r:
+             ^
+TypeError: 'InlineKeyboardButton' object is not iterable
+Traceback (most recent call last):
+  File "/home/mandip/Downloads/File-Sharing-Bot/plugins/bsettings.py", line 145, in settings
+    await retry_on_flood(message.reply_photo)(
+  File "/home/mandip/Downloads/File-Sharing-Bot/helper/helper_func.py", line 625, in wrapped
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/types/messages_and_media/message.py", line 5177, in reply_photo
+    return await self._client.send_photo(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/methods/messages/send_photo.py", line 381, in send_photo
+    reply_markup=await reply_markup.write(self) if reply_markup else None,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mandip/Downloads/File-Sharing-Bot/.venv/lib/python3.12/site-packages/pyrogram/types/bots_and_keyboards/inline_keyboard_markup.py", line 65, in write
+    for b in r:
+             ^
+TypeError: 'InlineKeyboardButton' object is not iterable
+[2026-11-27 15:36:30] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 15:36:31] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 15:39:22] [INFO] runner.py:176 - Runner started
+[2026-11-27 15:39:25] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 15:39:25] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 15:39:30] [WARNING] bot.py:130 - [Bot] Can Send Premium Emjoi: True
+[2026-11-27 15:39:30] [INFO] bot.py:149 - @ShanksXagent Bot Running..!
+[2026-11-27 15:44:25] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 15:44:26] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 15:49:26] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 15:49:27] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 15:54:27] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 15:54:28] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 15:59:28] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 15:59:28] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 16:04:28] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 16:04:28] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 16:09:28] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 16:09:28] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 16:14:29] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 16:14:29] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 16:16:20] [INFO] bot.py:170 - Bot stopped.
+[2026-11-27 16:16:41] [INFO] runner.py:176 - Runner started
+[2026-11-27 16:16:43] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 16:16:43] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 16:16:49] [WARNING] bot.py:130 - [Bot] Can Send Premium Emjoi: True
+[2026-11-27 16:16:49] [INFO] bot.py:149 - @ShanksXagent Bot Running..!
+[2026-11-27 16:21:43] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 16:21:44] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 16:26:44] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 16:26:45] [INFO] runner.py:199 - Runner cycle complete
+[2026-11-27 16:31:45] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-11-27 16:31:46] [INFO] runner.py:199 - Runner cycle complete
+[2026-12-02 10:47:07] [INFO] runner.py:176 - Runner started
+[2026-12-02 10:47:09] [INFO] runner.py:188 - Runner cycle: processing 3 users
+[2026-12-02 10:47:09] [INFO] runner.py:199 - Runner cycle complete
+[2026-12-02 10:47:13] [WARNING] bot.py:130 - [Bot] Can Send Premium Emjoi: True
+[2026-12-02 10:47:13] [INFO] bot.py:149 - @ShanksXagent Bot Running..!

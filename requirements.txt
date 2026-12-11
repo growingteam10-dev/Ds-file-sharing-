@@ -1,0 +1,15 @@
+# --- For-Bot-Working --------- #
+Kurigram
+kuricrypt
+uvloop
+python-dotenv
+
+# --- For-Database ------------ #
+motor
+dnspython
+
+# --- For-Web-Response ------- #
+aiohttp
+qrcode
+
+aiocache
