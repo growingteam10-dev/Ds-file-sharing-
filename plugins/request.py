@@ -3,7 +3,8 @@ from helper.database import shanks_db
 from helper.helper_func import random_pic, random_style, tr_small_caps, split_list, ButtonStyle
 from pyrogram.errors import  UserIsBlocked, PeerIdInvalid
 from helper.helper_func import retry_on_flood
-from datetime import datetime, timedelta, UTC
+from datetime import datetime, timedelta, timezone
+UTC = timezone.utc
 from pyrogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 import re
 
