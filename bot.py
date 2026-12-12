@@ -2,6 +2,20 @@ from pyrogram import Client, filters
 import sys
 import re
 from datetime import datetime
+import os, threading
+from http.server import BaseHTTPRequestHandler, HTTPServer
+
+def _keep_alive():
+    class H(BaseHTTPRequestHandler):
+        def do_GET(self):
+            self.send_response(200)
+            self.end_headers()
+            self.wfile.write(b"Bot is alive")
+        def log_message(self, *a):
+            pass
+    HTTPServer(("0.0.0.0", int(os.environ.get("PORT", 10000))), H).serve_forever()
+
+threading.Thread(target=_keep_alive, daemon=True).start()
 
 from config import (
     API_HASH, APP_ID, BOT_TOKEN,
